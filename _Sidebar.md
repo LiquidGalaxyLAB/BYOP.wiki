@@ -9,6 +9,6 @@
 * Edit POI
 * Delete POI
 
-### Upload to Physical Web Beacon
-### Edit
-### Delete 
+### Upload Document to Physical Web Beacon
+### Edit Document
+### Delete Document
