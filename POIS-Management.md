@@ -1,5 +1,5 @@
 # POIS Management
-## Add Document
+## [Add Document](add-document)
 ## [Add POI](pois-list)
 ## Upload to Physical Web Beacon
 ## Edit
