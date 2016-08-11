@@ -8,7 +8,7 @@ To add a new document, the user must click the green plus button ![](https://git
 ![](https://github.com/LiquidGalaxyLAB/BYOP/blob/master/assets/NewDocument.png?raw=true)
 
 ## [Add POI](pois-list)
-![](https://github.com/LiquidGalaxyLAB/BYOP/blob/master/assets/addPoi.png?raw=true)
+If the user clicks on the location button ![](https://github.com/LiquidGalaxyLAB/BYOP/blob/master/assets/addPoi.png?raw=true), the applications will load the pois contained in the surrounding file in the [POIS List](pois-list) screen.
 ## Upload to Physical Web Beacon
 When the user completed with its document and wants to upload it to a Physical Web Beacon, she/he must click on the Physical Web Icon ![](https://github.com/LiquidGalaxyLAB/BYOP/blob/master/assets/uploadIcon.png?raw=true). Then a new screen will be displayed.
 ![](https://github.com/LiquidGalaxyLAB/BYOP/blob/master/assets/uploadPW.png?raw=true)
